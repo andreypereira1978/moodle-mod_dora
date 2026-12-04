@@ -8,7 +8,7 @@ The plugin itself only connects your Moodle site to that service.
 
 ## Requirements
 
-- Moodle 4.5.
+- Moodle 4.5 to 5.3 (PostgreSQL or MySQL).
 - The Moodle site served over HTTPS (needed for the microphone and for embedding the player).
 - The server must be able to reach `https://dorai.online`.
 - Cron running, so lessons finished after the learner leaves the page are recorded.
@@ -18,7 +18,9 @@ The plugin itself only connects your Moodle site to that service.
 1. Site administration → Plugins → Install plugins, and upload the ZIP file
    (or copy this folder to `mod/dora`).
 2. Follow the upgrade screen.
-3. Enter your **Dora API key** in the plugin settings.
+3. In the Dora panel, open **Integration key**, choose **Generate key** and copy it (it is shown only
+   once).
+4. Paste it as the **Dora API key** in the plugin settings.
 
 ## Use
 
